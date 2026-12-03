@@ -64,6 +64,10 @@ Trust base, in one sentence: everything above is relative to the soundness of th
 hand, reviewed by independent readings, tested on real polygons), and the SAT side is proof-logged only where the table
 says so.
 
+## Partial results toward the general problem (3 Dec 2026)
+
+The folder [`partial-results-2026-12/`](partial-results-2026-12/) publishes the work done beyond small n: a status report, a Lean 4 formalisation of 76 supporting results, an explicit dual certificate bounding a combinatorial relaxation of the surplus by 0.26895 n², exact small-n results (including the Erdős-Fishburn sum conjecture for n ≤ 11), refuted conjectures with counterexamples, methods that cannot reach the goal, and the open step. It does not solve the problem and does not improve the published record. Start with [`partial-results-2026-12/report/Erdos982_status_report_2026-12-03.pdf`](partial-results-2026-12/report/Erdos982_status_report_2026-12-03.pdf).
+
 ## What's new (7 Nov 2026)
 
 - **`c4/` — Fishburn's C4 for n = 9, 10, 11.** Σ_x t(x) ≥ C(n, 2) for every strictly convex n-gon, where t(x) is the
@@ -225,6 +229,8 @@ on the hand proofs and the review.
 - **The earlier n = 10 search** (b) has no checked proof logs; it predates the certified pipeline. The certified run (a) covers n = 10 on its own.
 
 ## Repository layout
+
+- `partial-results-2026-12/`: partial results toward the general problem (report, register of attempts, Lean project, LP dual certificate, small-n code and run records). See its own README.
 
 - `code/`: the encoding (`e982lib.py`), the incremental search (`cube982o.py`), the batched proof-producing search
   (`cube982p.py`), the proof check (`checkproofs.py`, `chk.sh`), per-piece re-certification (`recert.py`,

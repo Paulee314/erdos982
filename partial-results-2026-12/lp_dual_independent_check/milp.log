@@ -1,0 +1,7 @@
+caps [17, 17, 17, 17, 17, 17, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 17, 17, 17, 17, 17, 17] vars 5104 rows 5080
+0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+MILP obj + 2Q = 21.999999999032298  dual bound + 2Q = 21.999999999032298  exact F at argmin = 22 m = [0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+
+real	14m30.326s
+user	9m31.693s
+sys	0m3.466s

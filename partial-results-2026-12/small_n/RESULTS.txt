@@ -1,0 +1,23 @@
+apexbal/small_n -- M1(n) = max (Isum - max_a I(a)), M2(n) = max (Isum - top two I(a)) over strictly convex n-gons
+(I(a) = number of pairs {x,y} with |ax| = |ay|; Claude agent, 2026-11-22 00:51-04:35 CST)
+
+n | C(n,2) | regular: Isum-maxI | M1 upper bound (SAT, top-vertex cover)        | M1 realised            | M2 upper / realised
+5 | 10     | 8                  | M1>=9 UNSAT, 0 models                        | 8 regular pentagon     | M2>=7 UNSAT / 6 regular
+6 | 15     | 10                 | M1>=15 UNSAT (3 Lambda kills, cert-checked)  | 14 two-ring hexagon    | M2>=11 UNSAT / 10
+7 | 21     | 18                 | M1>=20 UNSAT                                 | 19 equilateral heptagon| M2>=16 UNSAT / 15 regular
+8 | 28     | 21                 | M1>=28 UNSAT, 0 models                       | 27 sqrt7 octagon       | M2>=23 UNSAT (3 Lambda) / 22 octagon
+9 | 36     | 32                 | M1>=33: RUNNING, 1048/1424 pieces UNSAT at 04:30, 4223 models all Lambda-killed, 0 realised, 0 survivors | 32 regular | M2>=29: stopped early, 226/1424 pieces UNSAT (5 models, Lambda-killed)
+10| 45     | 36                 | M1>=45: stopped after 132/8715 pieces (0 models)  | 44 two-ring decagon    | 38 two-ring decagon (lower bound only)
+
+Two-ring 2k-gon (vertices at angles pi*j/k, radius 1 for even j, r for odd j, r tuned for one extra coincidence):
+I = (k+1, k-1) alternating, Isum = n^2/2, M1 = C(n,2) - 1, M2 = C(n,2) - 1 - (k+1); checked at 90 digits for n = 8..20 even.
+n = 10: r = (1 + sqrt(1 + phi^2)) / phi^2 = 1.10850853925546603769...
+
+All upper bounds are solver-only (CaDiCaL 1.5.3) relative to the iconv encoding (Enc + G,X,O); every Lambda kill was
+re-verified by lib/check_lambda_certs.py (logs/lambda_check.log, 0 failed).  Encoding validation: logs/val_*.log, val2_*.log.
+Realised polygons: logs/certify_small.jsonl (110-digit re-polish).  Code: code/m1_sat.py, code/certify_m.py.
+Progress check for the n = 9 run:
+  cat runs/M1_n9/done* | wc -l   (1424 = complete);  grep DONE logs/M1_n9_W4_w*.log;  cat runs/M1_n9/surv* runs/M1_n9/realised* | wc -l
+If all 4 workers print DONE with 0 survivors and 0 realised, M1(9) = 32 (solver-only).
+
+2026-11-22 11:45 FINAL n=9: M1(9) = 32 (regular enneagon), solver-only. All 1424 pieces UNSAT at T=33, 0 survivors, 0 realised; 32515 Lambda certificates re-verified exactly, 0 failed (logs/lambda_check_M1n9_final.log).

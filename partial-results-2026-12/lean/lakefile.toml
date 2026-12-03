@@ -1,0 +1,17 @@
+name = "erdos982"
+defaultTargets = ["Erdos982"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+# Same Mathlib tag as google-deepmind/formal-conjectures (lean-toolchain v4.33.1),
+# so that anything proved here can be ported there without version changes.
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "Erdos982"

@@ -1,0 +1,7 @@
+binning bounds OK for n = 3 .. 200
+D = 64547/240000 0.26894583333333333  5/18 = 0.2777777777777778
+objective <= D n^2 for n = 3 .. 1500  max obj/n^2 = 0.2687652115513768
+
+real	0m23.522s
+user	0m22.317s
+sys	0m0.037s
