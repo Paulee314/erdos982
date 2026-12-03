@@ -1,7 +1,7 @@
 ---
 title: "Erdős Problem #982: partial results, computational evidence, dead ends and the open step"
 author: "Paul J. Lee (Memento Capital LLC, Houston). ORCID 0009-0009-4808-6177"
-date: "Status report, 3 December 2026"
+date: "Status report, 3 December 2026 (revised the same day: final counts in Section 6.2)"
 ---
 
 ## Summary
@@ -112,7 +112,7 @@ The values 7, 13, 19 fit a straight line as well as a fixed share, so these data
 - Pairing rule ("each unit of surplus is matched to a once-only distance seen by a member of its class"): held on 577 library polygons, **REFUTED** at n = 8 by five octagons built on a rhombus of two equilateral triangles.
 - "Seen" rule (someone sees a member of the class at a once-only distance): no failure on 582 polygons; single-class form EXACT for n ≤ 8; n = 9 incomplete (126 unresolved patterns).
 - "Touch" rule: EXACT for n ≤ 12. No proof for all n; any proof needs angle facts.
-- Two-unit matching test (can two units of surplus be forced to share one payment): impossible for n ≤ 9 (EXACT). At n = 10 all 10,743 pieces are done with no realised polygon; 4,261 candidate patterns remain to be excluded one by one: 2,675 excluded (1,884 exactly, 791 numerically), and of the last 1,586, 961 are excluded exactly so far and 625 are in the numerical stage. The near misses are almost all the same rhombus. Of the 207 non-rhombus patterns ("two 3-classes sharing a corner"), 181 are proved impossible by exact Gröbner certificates on at most 8 corners, without convexity; 26 are excluded numerically only. Three-unit test: impossible for n ≤ 8.
+- Two-unit matching test (can two units of surplus be forced to share one payment): impossible for n ≤ 9 (EXACT). At n = 10 all 10,743 pieces are done with no realised polygon. The search left 4,261 candidate patterns, and every one has now been excluded: 3,026 exactly (Gröbner bases) and 1,235 numerically (no real solution of the equalities with the corners kept apart; evidence, not proof). 3,819 of the patterns contain the same rhombus of two equilateral triangles. Of the 442 that do not, 207 were classified as "two 3-classes sharing a corner": 181 of those are proved impossible by exact Gröbner certificates on at most 8 corners, without convexity, and 26 are excluded numerically only. The supplementary note has the argument for the rhombus case. Three-unit test: impossible for n ≤ 8.
 
 ## 7. Refuted claims (do not re-propose)
 

@@ -1,2 +1,4 @@
 new     1586
 dead 103 nonconvex 858 undecided 625
+realise checked 625 exact convex [] min residual 0.007811141239
+DONE

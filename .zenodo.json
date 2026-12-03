@@ -1,12 +1,34 @@
 {
   "title": "Erdős Problem #982: small-n verification (n ≤ 13) and partial results, with code, data, Lean formalisation and status report",
   "upload_type": "software",
-  "description": "Code, run manifests, audit reports and write-up for a computer verification of Erdős Problem #982 for small n: every strictly convex n-gon with n ≤ 13 has a vertex from which there are at least ⌊n/2⌋ distinct distances to the other vertices. Version 2 (December 2026) adds the folder partial-results-2026-12: a status report on work toward the general problem (the surplus ledger identity, a Lean 4 formalisation of 76 supporting results, an explicit dual certificate bounding a combinatorial relaxation by 0.26895 n², exact small-n results including the Erdős-Fishburn sum conjecture for n ≤ 11, refuted conjectures with counterexamples, methods that cannot reach the goal, and the open step). The partial results do not solve the problem and do not improve the published record. The n = 12 DRUP proofs are archived separately (doi:10.5281/zenodo.23880465). AI tools were used for the computations, code and reviews; see the report and the 'Credits and AI use' section of the README.",
-  "creators": [{"name": "Lee, Paul J.", "orcid": "0009-0009-4808-6177"}],
-  "keywords": ["Erdős problems", "distinct distances", "convex polygons", "SAT", "proof certificates", "Lean 4", "linear programming duality"],
+  "description": "Code, run manifests, audit reports and write-up for a computer verification of Erdős Problem #982 for small n: every strictly convex n-gon with n ≤ 13 has a vertex from which there are at least ⌊n/2⌋ distinct distances to the other vertices. Version 2 (December 2026) adds the folder partial-results-2026-12: a status report on work toward the general problem (the surplus ledger identity, a Lean 4 formalisation of 76 supporting results, an explicit dual certificate bounding a combinatorial relaxation by 0.26895 n², exact small-n results including the Erdős-Fishburn sum conjecture for n ≤ 11, refuted conjectures with counterexamples, methods that cannot reach the goal, and the open step). Version 2.1 adds a supplementary note with the arguments behind four of the partial results, an exact check for the few-circles theorem, and the final counts of the n = 10 matching test. The partial results do not solve the problem and do not improve the published record. The n = 12 DRUP proofs are archived separately (doi:10.5281/zenodo.23880465). AI tools were used for the computations, code and reviews; see the report and the 'Credits and AI use' section of the README.",
+  "creators": [
+    {
+      "name": "Lee, Paul J.",
+      "orcid": "0009-0009-4808-6177"
+    }
+  ],
+  "keywords": [
+    "Erdős problems",
+    "distinct distances",
+    "convex polygons",
+    "SAT",
+    "proof certificates",
+    "Lean 4",
+    "linear programming duality"
+  ],
   "license": "cc-by-4.0",
   "related_identifiers": [
-    {"identifier": "10.5281/zenodo.23880465", "relation": "isSupplementedBy", "scheme": "doi", "resource_type": "dataset"},
-    {"identifier": "https://github.com/Paulee314/erdos982", "relation": "isIdenticalTo", "scheme": "url"}
+    {
+      "identifier": "10.5281/zenodo.23880465",
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/Paulee314/erdos982",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
   ]
 }

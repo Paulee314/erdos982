@@ -66,7 +66,7 @@ says so.
 
 ## Partial results toward the general problem (3 Dec 2026)
 
-The folder [`partial-results-2026-12/`](partial-results-2026-12/) publishes the work done beyond small n: a status report, a Lean 4 formalisation of 76 supporting results, an explicit dual certificate bounding a combinatorial relaxation of the surplus by 0.26895 n², exact small-n results (including the Erdős-Fishburn sum conjecture for n ≤ 11), refuted conjectures with counterexamples, methods that cannot reach the goal, and the open step. It does not solve the problem and does not improve the published record. Start with [`partial-results-2026-12/report/Erdos982_status_report_2026-12-03.pdf`](partial-results-2026-12/report/Erdos982_status_report_2026-12-03.pdf).
+The folder [`partial-results-2026-12/`](partial-results-2026-12/) publishes the work done beyond small n: a status report, a Lean 4 formalisation of 76 supporting results, an explicit dual certificate bounding a combinatorial relaxation of the surplus by 0.26895 n², exact small-n results (including the Erdős-Fishburn sum conjecture for n ≤ 11), refuted conjectures with counterexamples, methods that cannot reach the goal, and the open step. It does not solve the problem and does not improve the published record. Start with [`partial-results-2026-12/report/Erdos982_status_report_2026-12-03.pdf`](partial-results-2026-12/report/Erdos982_status_report_2026-12-03.pdf). A supplementary note, [`Erdos982_supplementary_note_2026-12-03.pdf`](partial-results-2026-12/report/Erdos982_supplementary_note_2026-12-03.pdf), added the same day (v2.1), gives the arguments behind four of the items.
 
 ## What's new (7 Nov 2026)
 
