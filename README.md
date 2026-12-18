@@ -274,3 +274,7 @@ note. For the 7 Nov additions in particular, AI agents wrote the encodings, driv
 audited the searches, found and fixed the round-2 bug, did the literature search, and drafted the folder READMEs; a
 second and a third model refereed the clause families and the LP row families in writing. I directed the work and take
 full responsibility for its content. Corrections are welcome as GitHub issues.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). The papers, notes and data are released under CC BY 4.0, as recorded in the Zenodo metadata.
